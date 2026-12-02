@@ -1,10 +1,10 @@
 Summary:	Metadata Anonymisation Toolkit
 Name:		mat2
 Version:	0.13.5
-Release:	4
+Release:	5
 License:	LGPLv3+
 Group:		File tools
-URL:		https://mat.boum.org/
+URL:		https://github.com/jvoisin/mat2
 Source0:	https://0xacab.org/jvoisin/%{name}/-/archive/%{version}/%{name}-%{version}.tar.bz2
 #Source1:	https://0xacab.org/jvoisin/%{name}/uploads/289306e110d1425db0d3ce017065f73b/%{name}-%{version}.tar.gz.asc
 BuildArch:	noarch
